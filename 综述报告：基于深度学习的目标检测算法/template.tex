@@ -1,0 +1,89 @@
+
+\documentclass[UTF8]{ctexart}
+
+\usepackage{amsmath}
+\usepackage{cases}
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage[margin=1in]{geometry}
+\geometry{a4paper}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+
+\usepackage{authblk}
+
+\title{综述报告：基于深度学习的目标检测算法}
+\author{
+  同学1 \texttt{2023XXXXX}
+}
+\date{}
+
+\begin{document}
+
+\fancyhead[C]{基于深度学习的目标检测算法}
+\fancyfoot[C]{\thepage}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{引言}
+\textcolor{red}{分数占比50$\%$。每人选定一个感兴趣的科学研究方向（如深度学习、迁移学习、在线学习、图像识别和目标检测等），通过网络、数字图书馆等，查阅并研读最新资料（包含近5年、顶级会议或期刊论文15篇以上，如CVPR, ICCV, TPAMI, etc.，5个最优秀的领域专家、单位网站），用Latex撰写相关综述报告，要求写作规范，条理清晰，逻辑严密。综述报告的篇幅不低于8页(目录不计入总页数)。}
+
+
+简要概述问题背景，动机，现状\cite{王合英2018自主探究实验对学生综合素质和创新能力的培养}，意义，章节安排等
+
+\section{深度学习的目标检测算法}
+比如模型，数据集，和评价指标等
+
+\subsection{子标题1}
+\begin{figure*}[htb]
+\begin{center}
+ \includegraphics{picture/example.png}
+  \caption{Change the picture by yourself.}
+\label{fig_one}
+\end{center}
+\end{figure*}
+
+\subsection{子标题2}
+\begin{table}[htbp]
+  \centering
+\caption{表格分析.}
+\begin{tabular}{|c|c|c|c|c|c|}
+ \hline
+线圈名称 & R'(Ω) & Va(V) & V(V) & Vr'(V) & Vo(V)\\
+ \hline
+线圈1(空气芯) & 123 & 456 & 789 & 012 & 345\\
+ \hline
+线圈2(空气芯) & 123 & 456 & 789 & 012 & 345\\
+ \hline
+线圈3(铝芯) & 123 & 456 & 789 & 012 & 345\\
+ \hline
+线圈4(铝芯) & 123 & 456 & 789 & 012 & 345\\
+ \hline
+\end{tabular}
+\label{table_1}
+\end{table}
+
+
+\subsection{展示一下行间公式}
+\subsubsection{行间公式}
+% 行间公式用 $$ $$ 或者 \[ \] 来框住都可以，但在 LaTeX 中前者会改变行文的默认行间距，因此不推荐采用。
+\paragraph{}这是一个不确定度计算。
+\[
+U_k=tinv(x,y)×s_k=xxx
+\]
+\subsubsection{相对于行内公式}
+这是一个不确定度计算：$U_k=tinv(x,y)×s_k=xxx$
+
+
+\section{结语}
+对XX方向进行总结
+
+
+\bibliographystyle{plain}
+\bibliography{./template}  %bib文件名
+
+\end{document}

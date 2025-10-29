@@ -1,0 +1,111 @@
+
+\documentclass[UTF8]{ctexart}
+
+\usepackage{amsmath}
+\usepackage{cases}
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage[margin=1in]{geometry}
+\geometry{a4paper}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+
+\usepackage{authblk}
+
+\title{实验报告：基于CNN的手写汉字字符识别}
+\author{
+  同学1 \texttt{2023XXXXX}；
+  同学2 \texttt{2023XXXXX}；
+  同学3 \texttt{2023XXXXX}；\\
+  同学4 \texttt{2023XXXXX}；
+  同学5 \texttt{2023XXXXX}；
+}
+\date{}
+
+\begin{document}
+
+\fancyhead[C]{基于CNN的手写汉字字符识别}
+\fancyfoot[C]{\thepage}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{引言}
+\textcolor{red}{分数占比30$\%$。学生按感兴趣的研究方向，最多5人一组完成一项与自己研究方向相关的神经网络应用实验和技术报告。围绕当前典型神经网络的数学分析、训练方法和在模式识别、信号处理以及控制系统等工程实践问题中的应用。其主要内容包括引言 (背景、动机、现状、贡献、章节安排等）、问题描述、解决方案、理论证明或实验验证 (基准数据、表、图等）、相关工作及比较、总结和展望、参考文献等。用Latex撰写相关实验报告，实验报告的篇幅要求不低6页(目录不计入总页数)。}
+
+简要概述问题背景，动机，现状\cite{王合英2018自主探究实验对学生综合素质和创新能力的培养}，意义，章节安排等
+
+\section{本文的方法}
+介绍问题和采用的模型方案。
+
+
+
+\subsection{问题定义}
+介绍问题
+
+\subsection{模型框架}
+介绍解决方案
+\begin{figure*}[htb]
+\begin{center}
+ \includegraphics{picture/example.png}
+  \caption{Change the picture by yourself.}
+\label{fig_one}
+\end{center}
+\end{figure*}
+
+\subsection{展示一下行间公式}
+\subsubsection{行间公式}
+% 行间公式用 $$ $$ 或者 \[ \] 来框住都可以，但在 LaTeX 中前者会改变行文的默认行间距，因此不推荐采用。
+\paragraph{}这是一个不确定度计算。
+\[
+U_k=tinv(x,y)×s_k=xxx
+\]
+\subsubsection{相对于行内公式}
+这是一个不确定度计算：$U_k=tinv(x,y)×s_k=xxx$
+
+\section{实验和结果分析}
+
+\subsection{实验设置和数据集}
+介绍实验的评价指标，以及数据集，模型参数等
+
+
+
+\subsection{结果分析}
+
+以表格和图片可视化的形式，分析实验结果
+
+\begin{table}[htbp]
+  \centering
+\caption{表格分析.}
+\begin{tabular}{|c|c|c|c|c|c|}
+ \hline
+线圈名称 & R'(Ω) & Va(V) & V(V) & Vr'(V) & Vo(V)\\
+ \hline
+线圈1(空气芯) & 123 & 456 & 789 & 012 & 345\\
+ \hline
+线圈2(空气芯) & 123 & 456 & 789 & 012 & 345\\
+ \hline
+线圈3(铝芯) & 123 & 456 & 789 & 012 & 345\\
+ \hline
+线圈4(铝芯) & 123 & 456 & 789 & 012 & 345\\
+ \hline
+\end{tabular}
+\label{table_1}
+\end{table}
+
+
+
+\section{总结及展望}
+对全文做出总结
+
+
+\section{实验分工描述}
+对各个同学的贡献做出介绍
+
+\bibliographystyle{plain}
+\bibliography{./template}  %bib文件名
+
+\end{document}
